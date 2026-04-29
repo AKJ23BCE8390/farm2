@@ -15,7 +15,7 @@ import {
 const { width } = Dimensions.get("window");
 
 // ⚠️ WARNING: Never expose production keys in frontend code.
-const API_KEY = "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"; 
+const API_KEY = process.env.EXPO_PUBLIC_GROQ_API_KEY;; 
 
 export default function Index() {
   const [data, setData] = useState({
